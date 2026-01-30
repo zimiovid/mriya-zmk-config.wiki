@@ -342,3 +342,8 @@ ZMK поддерживает до 5 Bluetooth-профилей. Можно на�
 ---
 
 *Вуаля — всё пашет.*
+
+
+Отделенную благодарность хочу выразить группе [SplitKB](https://t.me/splitkb) и в частности админу [kentbrokeman](https://t.me/kentbrokeman) который всегда был на связи и помогал дельными советами по поводу прошивки клавы. Всем рекомендую!
+
+<img width="120" height="auto" alt="splitkb" src="https://github.com/user-attachments/assets/37b4fdcd-baf6-49df-9830-d249e1e14544" />
